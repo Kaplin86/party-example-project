@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://bxtneerwtbfrl"]
+
+[ext_resource type="Script" uid="uid://sb563sd43spv" path="res://scenes/results.gd" id="1_qh7lt"]
+
+[node name="Node2D" type="Node2D" unique_id=1634939567]
+script = ExtResource("1_qh7lt")
+
+[node name="Label" type="Label" parent="." unique_id=2090556521]
+offset_right = 1159.0
+offset_bottom = 101.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 35
+text = "GAME END:
+HERES YOUR PHRASES:"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=2143266763]
+offset_left = 23.0
+offset_top = 112.0
+offset_right = 1136.0
+offset_bottom = 643.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 29
+text = "H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H"
+horizontal_alignment = 1

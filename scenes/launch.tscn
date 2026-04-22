@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://8dti2akcd1fj"]
+
+[ext_resource type="Script" uid="uid://b8f8gjfhptk0s" path="res://scripts/launchScreen.gd" id="1_qys52"]
+
+[node name="Node2D" type="Node2D" unique_id=94748159]
+script = ExtResource("1_qys52")
+
+[node name="Create" type="Button" parent="." unique_id=438773784]
+offset_left = 833.0
+offset_top = 346.0
+offset_right = 952.0
+offset_bottom = 377.0
+text = "Create a room"
+
+[node name="Join" type="Button" parent="." unique_id=418817259]
+offset_left = 956.0
+offset_top = 429.0
+offset_right = 994.0
+offset_bottom = 460.0
+text = "Join"
+
+[node name="CodeInput" type="LineEdit" parent="." unique_id=2131946420]
+offset_left = 832.0
+offset_top = 429.0
+offset_right = 953.0
+offset_bottom = 460.0
+placeholder_text = "CODE"
+
+[node name="Logo" type="Label" parent="." unique_id=606434388]
+offset_left = 260.0
+offset_top = 37.0
+offset_right = 899.0
+offset_bottom = 107.0
+scale = Vector2(0.99425286, 2.137931)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 51
+text = "REALLY COOL TELEPHONE"
+
+[node name="Or" type="Label" parent="." unique_id=561800197]
+modulate = Color(0, 0, 0, 1)
+offset_left = 871.0
+offset_top = 381.0
+offset_right = 914.0
+offset_bottom = 423.0
+theme_override_font_sizes/font_size = 30
+text = "OR"
+
+[node name="Panel" type="Panel" parent="." unique_id=474188892]
+offset_left = 34.0
+offset_top = 174.0
+offset_right = 560.0
+offset_bottom = 629.0
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Panel" unique_id=983817605]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 21
+text = "Hi guys! Kaplin here with this really cool game.
+This is an example for my multiplayer api, specifically for the party sidequest for flavortown!! wow!!!!
+
+You should be able to create a room or join one!
+
+Anyways heres a rundown of the game:
+At the start of the round, each player will be able to put a phrase.
+Then, this phrase will be passed around to another player, but half of the text will be turned into \"?\"
+You must then reformulate that into what you think the phrase was.
+"
+
+[connection signal="pressed" from="Create" to="." method="_on_create_pressed"]
+[connection signal="pressed" from="Join" to="." method="_on_join_pressed"]

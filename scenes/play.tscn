@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://cwm3tc4q83hdm"]
+
+[ext_resource type="Script" uid="uid://c2jnvou5cj1fp" path="res://scripts/playScreen.gd" id="1_8r3iy"]
+
+[node name="Node2D" type="Node2D" unique_id=1652926910]
+script = ExtResource("1_8r3iy")
+
+[node name="TextEdit" type="LineEdit" parent="." unique_id=303743641]
+offset_left = 274.0
+offset_top = 282.0
+offset_right = 839.0
+offset_bottom = 335.0
+theme_override_font_sizes/font_size = 29
+placeholder_text = "PHRASE"
+max_length = 30
+
+[node name="Label" type="Label" parent="." unique_id=1927786720]
+offset_left = 95.0
+offset_top = 220.0
+offset_right = 1014.0
+offset_bottom = 270.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 36
+text = "Insert a phrase!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=586951630]
+offset_left = 468.0
+offset_top = 358.0
+offset_right = 619.0
+offset_bottom = 405.0
+text = "Submit"
+
+[node name="Control" type="Control" parent="." unique_id=631177539]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

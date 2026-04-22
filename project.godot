@@ -1,0 +1,28 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="MultiplayerGame"
+run/main_scene="uid://8dti2akcd1fj"
+config/features=PackedStringArray("4.6", "Forward Plus")
+
+[autoload]
+
+Background="*uid://hrej1tri7pfb"
+RoomManager="*uid://bpnjbjmfn5qmf"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"

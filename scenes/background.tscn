@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://hrej1tri7pfb"]
+
+[ext_resource type="Texture2D" uid="uid://wwuqqddrhe2" path="res://assets/phone.svg" id="1_bkp1e"]
+
+[node name="Background" type="Node2D" unique_id=1317049769]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=33053789]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1152.0
+offset_bottom = 648.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.97765154, 0.8788119, 1, 1)
+
+[node name="Parallax" type="Node2D" parent="." unique_id=1372378436]
+position = Vector2(498, 266)
+rotation = -0.4116054
+
+[node name="Parallax2D" type="Parallax2D" parent="Parallax" unique_id=1145562337]
+modulate = Color(1, 1, 1, 0.68235296)
+scroll_offset = Vector2(-706, 85)
+repeat_size = Vector2(74.85, 92.945)
+autoscroll = Vector2(5, 5)
+repeat_times = 17
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax/Parallax2D" unique_id=53677486]
+rotation = 0.2617994
+scale = Vector2(0.5623269, 0.5623269)
+texture = ExtResource("1_bkp1e")

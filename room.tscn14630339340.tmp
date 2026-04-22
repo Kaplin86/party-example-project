@@ -1,0 +1,98 @@
+[gd_scene format=3 uid="uid://onddblfabc8p"]
+
+[ext_resource type="Script" uid="uid://m62x3r81vrfw" path="res://scripts/roomScreen.gd" id="1_88gup"]
+[ext_resource type="Texture2D" uid="uid://4db0s5pkcdmi" path="res://assets/circle.svg" id="2_4o3f6"]
+[ext_resource type="Texture2D" uid="uid://bgm0tpc1ofmec" path="res://assets/player.svg" id="2_bisa2"]
+
+[node name="Node2D" type="Node2D" unique_id=46058043 node_paths=PackedStringArray("playerSprites")]
+script = ExtResource("1_88gup")
+playerSprites = [NodePath("Circle/Player1"), NodePath("Circle2/Player2"), NodePath("Circle3/Player3"), NodePath("Circle4/Player4"), NodePath("Circle5/Player5"), NodePath("Circle6/Player6")]
+playerColors = Array[Color]([Color(0.9192808, 4.47616e-06, 1.1551381e-06, 1), Color(0, 1, 0, 1), Color(0, 0, 1, 1), Color(1, 1, 0, 1), Color(0, 1, 1, 1), Color(1, 0, 1, 1)])
+
+[node name="Label" type="Label" parent="." unique_id=1955230263]
+offset_left = 65.0
+offset_top = 56.000008
+offset_right = 204.0
+offset_bottom = 90.00001
+rotation = -0.10782788
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 24
+text = "Room Code:"
+
+[node name="Code" type="Label" parent="Label" unique_id=2006795894]
+layout_mode = 0
+offset_left = -59.953915
+offset_top = 29.180046
+offset_right = 210.56885
+offset_bottom = 128.18005
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 72
+text = "0000"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Circle" type="Sprite2D" parent="." unique_id=1096968629]
+show_behind_parent = true
+position = Vector2(919, 142)
+scale = Vector2(1.6152625, 0.41449445)
+texture = ExtResource("2_4o3f6")
+
+[node name="Player1" type="Sprite2D" parent="Circle" unique_id=236603708]
+position = Vector2(-0.6190777, -108.56598)
+scale = Vector2(0.41635698, 1.6225206)
+texture = ExtResource("2_bisa2")
+
+[node name="Circle2" type="Sprite2D" parent="." unique_id=427709248]
+show_behind_parent = true
+position = Vector2(1052, 229)
+scale = Vector2(1.6152625, 0.41449445)
+texture = ExtResource("2_4o3f6")
+
+[node name="Player2" type="Sprite2D" parent="Circle2" unique_id=1409660989]
+position = Vector2(-0.6190777, -108.56598)
+scale = Vector2(0.41635698, 1.6225206)
+texture = ExtResource("2_bisa2")
+
+[node name="Circle3" type="Sprite2D" parent="." unique_id=1523575719]
+show_behind_parent = true
+position = Vector2(918, 305)
+scale = Vector2(1.6152625, 0.41449445)
+texture = ExtResource("2_4o3f6")
+
+[node name="Player3" type="Sprite2D" parent="Circle3" unique_id=1770045654]
+position = Vector2(-0.6190777, -108.56598)
+scale = Vector2(0.41635698, 1.6225206)
+texture = ExtResource("2_bisa2")
+
+[node name="Circle4" type="Sprite2D" parent="." unique_id=363104786]
+show_behind_parent = true
+position = Vector2(1058, 383)
+scale = Vector2(1.6152625, 0.41449445)
+texture = ExtResource("2_4o3f6")
+
+[node name="Player4" type="Sprite2D" parent="Circle4" unique_id=2101969381]
+position = Vector2(-0.6190777, -108.56598)
+scale = Vector2(0.41635698, 1.6225206)
+texture = ExtResource("2_bisa2")
+
+[node name="Circle5" type="Sprite2D" parent="." unique_id=1560782028]
+show_behind_parent = true
+position = Vector2(924, 481)
+scale = Vector2(1.6152625, 0.41449445)
+texture = ExtResource("2_4o3f6")
+
+[node name="Player5" type="Sprite2D" parent="Circle5" unique_id=404495571]
+position = Vector2(-0.6190777, -108.56598)
+scale = Vector2(0.41635698, 1.6225206)
+texture = ExtResource("2_bisa2")
+
+[node name="Circle6" type="Sprite2D" parent="." unique_id=1858606453]
+show_behind_parent = true
+position = Vector2(1060, 567)
+scale = Vector2(1.6152625, 0.41449445)
+texture = ExtResource("2_4o3f6")
+
+[node name="Player6" type="Sprite2D" parent="Circle6" unique_id=662118854]
+position = Vector2(-0.6190777, -108.56598)
+scale = Vector2(0.41635698, 1.6225206)
+texture = ExtResource("2_bisa2")
